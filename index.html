@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>localStorage Homework – Favorite Quote Saver</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <main class="page">
+        <section class="card">
+            <h1>Favorite Quote Saver</h1>
+            <p class="subtitle">Explain that the quote will be saved and survive refresh</p>
+            <div class="field">
+                <label for="quoteInput">Quote Input:</label>
+                <textarea id="quoteInput" class="textarea" rows="4"></textarea>
+                <div class="button-row">
+                    <button id="saveQuoteBtn" class="btn primary">Save Quote</button>
+                    <button id="clearQuoteBtn" class="btn ghost">Clear Quote</button>
+                </div>
+                <div class="display-block">
+                    <h2>Saved Quote:</h2>
+                    <p id="quoteDisplay" class="quote-display"></p>
+                    <p class="hint">Mention homework.js and refreshing the page</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
